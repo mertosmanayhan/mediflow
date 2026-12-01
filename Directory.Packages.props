@@ -58,7 +58,7 @@
       Wolverine, FastEndpoints veya kendi dispatcher'ını yazmak.
       İş ilanlarındaki yaygınlığı için bu seçildi.
     -->
-    <PackageVersion Include="MediatR" Version="14.2.0" />
+    <PackageVersion Include="MediatR" Version="15.0.0" />
     <!-- Girdi doğrulaması: isteğin ŞEKLİ doğru mu?
          (İş kuralları Domain'de kalır, buraya taşınmaz.) -->
     <PackageVersion Include="FluentValidation" Version="12.2.0" />
