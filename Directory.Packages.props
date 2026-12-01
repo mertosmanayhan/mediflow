@@ -103,7 +103,7 @@
     <!-- API'nin kendini tanımlayan OpenAPI belgesini üretmesi için -->
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
     <!-- O belgeyi tarayıcıda gezilebilir arayüze çeviren araç -->
-    <PackageVersion Include="Scalar.AspNetCore" Version="2.17.14" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.0" />
     <!-- Yapılandırılmış loglama: Serilog + Seq sink'i.
          Hangi log sağlayıcısının kullanıldığı bir HOST kararı, o yüzden
          bu paketler Api katmanında. Application sadece ILogger arayüzünü
