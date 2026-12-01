@@ -75,7 +75,7 @@
       Bu ayrım, Domain'in IPatientRepository'yi tanıyıp EF Core'u
       tanımamasıyla aynı mantık.
     -->
-    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
   </ItemGroup>
   <!-- ==========================================================
        VERİ ERİŞİMİ
